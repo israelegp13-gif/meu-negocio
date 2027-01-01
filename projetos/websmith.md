@@ -5,4 +5,4 @@ Criador de sites para oficinas mecânicas: a oficina cadastra nome, endereço, h
 - **Preços:** Essencial R$ 39,90 · Profissional R$ 69,90 · Premium R$ 119,90 /mês
 - **Repo:** `israelegp13-gif/oficina-websmith` · **Página:** https://preview--autosites.lovable.app/
 - **Stack:** TanStack Start, TypeScript, React, Tailwind CSS, Supabase/Lovable Cloud, Vitest
-- **Estado:** cadastro, publicação, cobrança e isolamento multi-tenant ainda não validados por completo — não vender como pronto antes de validar.
+- **Estado (último commit 2026-12-20):** cadastro, publicação, cobrança e isolamento multi-tenant ainda não validados por completo — não vender como pronto antes de validar.

@@ -18,7 +18,7 @@ Agência/escritório virtual de IA de Israel da Silva Pereira — produtos próp
 | Projeto | O que é | Preço de lançamento |
 |---|---|---|
 | **ZORVIA** | Fidelização + agenda com QR para beleza e estética | R$ 49,90 / 99,90 / 149,90 por mês |
-| **DUVORA** | Finanças para casais | R$ 19,90/mês |
+| **DUVORA** | Finanças para casais | Gratuito por enquanto (referência futura: R$ 19,90/mês) |
 | **WebSmith** | Criador de sites para oficinas mecânicas | R$ 39,90 / 69,90 / 119,90 por mês |
 | **VELORA Convites** | Convites digitais premium (nicho inicial: 15 anos) | R$ 89 / 129 / 149 |
 
