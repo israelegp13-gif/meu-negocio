@@ -1,7 +1,7 @@
 # Equipe — 6 departamentos
 
 ## Direção
-- **Jarvis (Diretor)** — comanda a equipe, apresenta o plano, Israel aprova. Skill: `agency-ceo`.
+- **Jobs (Diretor)** — comanda a equipe, apresenta o plano, Israel aprova. Skill: `agency-ceo`.
 
 ## Estratégia e Inteligência
 - **Estrategista** — onde atacar. Skill: `business-strategist`.

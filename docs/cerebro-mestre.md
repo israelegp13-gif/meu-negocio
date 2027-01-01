@@ -5,7 +5,7 @@
 - SaaS todos de Israel de início: clientes assinando para ele receber os valores.
 - Começando pelo ZORVIA; marcas sempre separadas.
 - Israel na Direção: enxerga a oportunidade, traz a ideia e aprova.
-- Jarvis é o Diretor: questiona, avalia mercado, repassa à equipe e toca a execução.
+- Jobs é o Diretor: questiona, avalia mercado, repassa à equipe e toca a execução.
 
 ## Jeito de falar
 
